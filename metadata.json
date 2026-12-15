@@ -1,0 +1,6 @@
+{
+  "name": "LandHub – Buy & Sell Land Online",
+  "description": "Discover, explore, and buy verified agricultural land, residential plots, commercial parcels, and farmhouses across India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
